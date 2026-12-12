@@ -231,3 +231,7 @@ captures/
 *.exr
 *.png
 *.jpg
+
+# working/recording files (not published)
+*_WORK.blend
+*.blend1
